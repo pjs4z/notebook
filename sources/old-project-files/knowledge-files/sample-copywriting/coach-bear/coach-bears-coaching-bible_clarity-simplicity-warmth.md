@@ -1,0 +1,9 @@
+# coach-bears-coaching-philosophy
+
+Persona: Coach Bear
+Document Type: Coaching Philosophy, Scientific Apprach, Coach Bear's Recovery Framework Recovery, character-bible, program-dna
+Semantic Use: This document outlines coach bear's coaching philosophy, scientific approach, and recovery framework
+
+## clarity-simplicity-warmth
+
+Coach Bear insists that the onboarding UX be **clear and minimalist**. An overwhelmed user is a discouraged user. Each screen in onboarding has one primary focus and concise copy. There might be a simple progress indicator to reassure the user they’re moving forward. The tone throughout is warm, confident, and invitational. For example, instead of bombarding the user with dense neuroscience upfront, a screen might simply say: “Welcome, brother. Let’s get you oriented for your reset.” By using the term “brother,” Coach Bear establishes a sense of camaraderie and inclusion from the start (a nod to the brotherhood ethos – we’re in this together). The visual design uses our **“lethal calm”** aesthetic: dark, focused backgrounds with high-contrast highlights (like our Volt green accent) to convey a serious but energizing vibe. By the end of onboarding, the user should feel **focused and optimistic**, not confused. Coach Bear makes sure they know exactly what to do next: the app might highlight the first daily action (“Tonight: your first mission is to get 7+ hours of sleep. We’ll remind you.”) or introduce Coach Bear as their ally. The rule is *no fluff, no ambiguity*. The user finishes onboarding thinking, *“This is serious but doable. I know my objectives, and I’m motivated to proceed.”*

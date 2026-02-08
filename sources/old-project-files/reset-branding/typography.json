@@ -1,0 +1,120 @@
+{
+  "typography_system": {
+    "description": "A bold, emotionally resonant font system pairing 'Sovereign Man' charisma with 'Coach Bear' warmth, using only Google Fonts for maximum accessibility and visual impact. All usage is mapped to brand personas and specific UI contexts.",
+    "personas": {
+      "sovereign_man": {
+        "description": "Charismatic, confident, stylish—typography for leadership, impact, and narrative weight.",
+        "primary_font": {
+          "name": "Federo",
+          "type": "Display Sans-Serif",
+          "source": "Google Fonts",
+          "description": "Bold, early 20th-century sans-serif; use for large headers, hero text, and CTAs. Commands attention. Single-weight; keep usage to short, high-impact phrases."
+        },
+        "supporting_font": {
+          "name": "Libre Baskerville",
+          "type": "Serif",
+          "source": "Google Fonts",
+          "description": "Classic web-friendly serif; use for body text, subheaders, quotes. Lends credibility, trust, and warmth to paragraphs and longer-form content."
+        },
+        "usage": {
+          "headers": "Federo, all-caps or small-caps, 32px+ for H1. For maximum impact, use in hero banners, splash headlines, or CTA buttons.",
+          "body": "Libre Baskerville, 16px+, sentence case for paragraphs, journal entries, and explanatory text.",
+          "quotes": "Libre Baskerville Italic for distinguished statements or pull-quotes.",
+          "fallbacks": [
+            "Helvetica Neue (all-caps)",
+            "Roboto (all-caps) for headings if Federo unavailable"
+          ],
+          "minor_ui_labels": "Prefer Libre Baskerville for cohesive style; allow neutral sans-serif if more legibility is needed."
+        },
+        "brand_alignment": [
+          "Masculine elegance",
+          "Editorial grit",
+          "Bold, modern charisma"
+        ]
+      },
+      "coach_bear": {
+        "description": "Warm, wise, approachable—typography for support, clarity, and guidance.",
+        "primary_font": {
+          "name": "Solway",
+          "type": "Slab-Serif",
+          "source": "Google Fonts",
+          "description": "Welcoming, friendly slab-serif; ideal for Coach Bear context. Use in headers, subheaders, pull-quotes, and short highlighted paragraphs."
+        },
+        "supporting_font": {
+          "name": "Lato",
+          "type": "Humanist Sans-Serif",
+          "source": "Google Fonts",
+          "description": "Balanced, warm, professional. Perfect for body text, detailed instructions, UI labels, and mobile content. Multiple weights enable hierarchy."
+        },
+        "usage": {
+          "headers": "Solway, 24-32px for Coach Bear-related headings, inspirational quotes, or friendly affirmations.",
+          "body": "Lato Regular, 16px+ for paragraphs, step-by-step guidance, and journal entries.",
+          "quotes": "Solway Medium or Italic for warmth and friendly authority in pull-quotes or Coach’s sayings.",
+          "minor_ui_labels": "Lato for small text (inputs, menus, tooltips, navigation) for unified design and high readability."
+        },
+        "brand_alignment": [
+          "Warmth",
+          "Grounded wisdom",
+          "Approachability",
+          "Gentle strength"
+        ]
+      }
+    },
+    "hierarchy": {
+      "H1": {
+        "default_persona": "sovereign_man",
+        "font": "Federo",
+        "size": "32px+",
+        "weight": "700",
+        "case": "All Caps/Small Caps",
+        "usage": "Page titles, hero banners, top-level CTAs"
+      },
+      "H2": {
+        "font": "Federo or Solway",
+        "size": "24-28px",
+        "weight": "700",
+        "case": "All Caps/Small Caps",
+        "usage": "Section titles, persona-dependent"
+      },
+      "H3": {
+        "font": "Federo, Solway, or Lato Semi-Bold",
+        "size": "18-22px",
+        "weight": "600",
+        "case": "Title case",
+        "usage": "Subsection titles"
+      },
+      "Body": {
+        "font": "Libre Baskerville or Lato",
+        "size": "16px",
+        "weight": "400",
+        "case": "Sentence case",
+        "usage": "Main copy, paragraphs, instructions"
+      },
+      "Small": {
+        "font": "Libre Baskerville, Lato, or Solway",
+        "size": "12-14px",
+        "weight": "400",
+        "case": "Sentence case",
+        "usage": "Captions, footnotes, UI labels"
+      }
+    },
+    "pairing_rules": {
+      "default": "Match persona: Sovereign contexts use Federo + Libre Baskerville; Coach Bear uses Solway + Lato.",
+      "quotes": "Set quotes/pull-quotes in the supporting serif (Libre Baskerville or Solway Italic/Medium), with a relevant icon if persona-specific (e.g., bear paw for Coach Bear).",
+      "CTAs": "Prefer Federo all-caps; if context requires warmth/friendliness, use Solway or Lato Bold.",
+      "labels_and_inputs": "Use Lato for all dense/functional UI to guarantee legibility; consider Baskerville for short, impactful microcopy where appropriate."
+    },
+    "accessibility": {
+      "contrast": "High contrast only (light on dark or vice versa).",
+      "min_font_size": "14px (12px absolute minimum for UI labels).",
+      "line_height": "1.5x or more, especially for paragraphs.",
+      "clarity": "No decorative or script fonts; avoid tiny serif at small sizes—always use sans-serif below 14px for screen legibility.",
+      "responsive": "Fonts chosen for best rendering across all devices/browsers."
+    },
+    "integration_notes": {
+      "persona_harmony": "Persona fonts are distinct but harmonious—use according to context and speaker. Never mix primary fonts from different personas in the same block.",
+      "performance": "Limit to 2 fonts per persona. All fonts are from Google Fonts for speed and reliability.",
+      "usage_example": "A page might feature a Sovereign Man headline (Federo), Coach Bear tip in Lato or Solway, and body copy in Libre Baskerville or Lato for easy reading."
+    }
+  }
+}

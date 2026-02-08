@@ -1,0 +1,80 @@
+{
+  "color_system": {
+    "description": "The Reset Order Color System is a cinematic dark mode-first palette engineered for disciplined, mythic UI. Every color serves a behavioral and emotional function, not just an aesthetic one.",
+    "foundational_canvas": {
+      "deep_midnight_navy": {
+        "value": "#0D1B2A",
+        "swatch": [500, 800, 900, 950],
+        "description": "Primary canvas for all UI. Nearly black with blue undertones, evokes focus, discipline, psychological depth.",
+        "emotional_function": "Elite, high-focus 'war room' vibe; lowers visual noise, enhances Forge Orange accents, supports late-night use."
+      },
+      "charcoal_gray": {
+        "value": "#333333",
+        "swatch": [500, 700, 800],
+        "description": "Primary canvas and section backgrounds. Iron undertones, for subtle contrast and depth.",
+        "emotional_function": "Sophisticated, reduces harshness of pure black, for dividers, fields, and modals."
+      }
+    },
+    "core_brand_accents": {
+      "forge_orange": {
+        "value": "#FF6A00",
+        "swatch": [25, 50, 100, 500, 700, 800],
+        "description": "Heart of The Reset Order. Energetic, signals progress, urgency, transformation.",
+        "behavioral_usage": [
+          "CTAs",
+          "Key metrics",
+          "Stateful icons",
+          "Active/selected states"
+        ],
+        "emotional_function": "Fire that forges steel; energizes and drives action."
+      },
+      "golden_amber": {
+        "value": "#FFB300",
+        "swatch": [50, 100, 500, 700],
+        "description": "Complementary warmth. Soft alerts, supporting buttons, status, highlights.",
+        "emotional_function": "Optimism, hope, encouragement; tempers Forge Orange intensity."
+      },
+      "phoenix_red": {
+        "value": "#E44D4D",
+        "swatch": [500, 700],
+        "description": "Sparingly used for critical states, badges, fire/phoenix symbolism.",
+        "emotional_function": "Urgency, narrative energy; never shameful, aligns with trauma-informed approach."
+      }
+    },
+    "supporting_neutrals_surface": {
+      "light_silver": {
+        "value": "#F5F5F5",
+        "swatch": [500, 700],
+        "description": "High-contrast text, legibility on dark canvas, inactive controls, subtle UI, and light surfaces."
+      },
+      "white": {
+        "value": "#FFFFFF",
+        "usage": "High-contrast text, overlays, rare light mode."
+      },
+      "slate_gray": {
+        "value": "#687690",
+        "usage": "Utility text, borders, minor backgrounds, structural balance."
+      },
+      "bone": {
+        "value": "#F7E9D0",
+        "usage": "Marketing/hero backgrounds, narrative contrast, warm relief from dark palette."
+      }
+    },
+    "specialty_stateful_accents": {
+      "soft_amber_glow": {
+        "range": "25–950",
+        "description": "Semi-transparent focus rings, hover glows, active halos; adds warmth/depth without clutter."
+      },
+      "steel_teal": {
+        "value": "#3AB7B8",
+        "usage": "Subtle success states, progress bars, secondary metrics, success chips. Used sparingly."
+      }
+    },
+    "rationale": {
+      "dark_mode": "Default, not optional. Sets mythic aesthetic and emotional tone, highest contrast for accents.",
+      "accent_discipline": "Accents (Forge Orange, Golden Amber) only for action/meaning, not decoration.",
+      "phoenix_red": "Signals urgency, never shame; fits trauma-informed doctrine.",
+      "every_color_has_a_job": "No superfluous hues; every swatch maps to a concrete UI state."
+    }
+  }
+}

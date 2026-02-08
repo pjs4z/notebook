@@ -10,3 +10,39 @@
 [debug] [2026-02-05T08:41:32.524Z] > authorizing via signed-in user (pablo@softreset.xyz)
 [debug] [2026-02-05T08:41:32.525Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
 [debug] [2026-02-05T08:41:32.525Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-07T01:50:16.083Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-07T01:50:16.084Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-07T01:50:16.090Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-07T01:50:16.090Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-07T01:50:16.353Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-07T01:50:16.354Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-07T01:50:16.354Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-07T01:50:16.355Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-07T01:50:16.436Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-07T01:50:16.437Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-07T01:50:16.437Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-07T01:50:16.437Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T03:45:56.502Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T03:45:56.503Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T03:45:56.509Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T03:45:56.509Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T03:45:56.675Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T03:45:56.675Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T03:45:56.676Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T03:45:56.676Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T03:45:56.735Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T03:45:56.735Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T03:45:56.736Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T03:45:56.736Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T04:41:13.445Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T04:41:13.446Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T04:41:13.451Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T04:41:13.451Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T04:41:13.615Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T04:41:13.616Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T04:41:13.616Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T04:41:13.616Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T04:41:13.675Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T04:41:13.675Z] > authorizing via signed-in user (pablo@softreset.xyz)
+[debug] [2026-02-08T04:41:13.675Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-08T04:41:13.675Z] > authorizing via signed-in user (pablo@softreset.xyz)

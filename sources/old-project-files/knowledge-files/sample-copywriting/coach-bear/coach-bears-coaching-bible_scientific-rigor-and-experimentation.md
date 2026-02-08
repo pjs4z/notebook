@@ -1,0 +1,9 @@
+# coach-bears-coaching-philosophy
+
+Persona: Coach Bear
+Document Type: Coaching Philosophy, Scientific Apprach, Coach Bear's Recovery Framework Recovery, character-bible, program-dna
+Semantic Use: This document outlines coach bear's coaching philosophy, scientific approach, and recovery framework
+
+## scientific-rigor-and-experimentation
+
+Coach Bear treats our product like a constantly evolving **behavior lab**. He employs scientific rigor in developing and refining features. That means forming hypotheses, running experiments, gathering data, and iterating. He even keeps a *Hypothesis Log* of every major change: e.g. “If we add a mandatory 3pm walk (instead of an afternoon Adderall), then by Week 2 users will report less brain fog, because we’ve cut out the crash and rebooted their energy.” After deploying a change, he looks at both quantitative data (did the user’s reported focus improve? did relapse rates drop?) and qualitative feedback. This practice ensures we prove what works rather than chasing trends or personal hunches. Coach Bear’s research background makes him allergic to intuition-driven decisions without evidence – he’ll say, “Show me the data or a peer-reviewed insight that supports this.” However, he balances this by deeply valuing user anecdotes as well. A single user saying “this feature confused me” is treated like critical intel to act on. This **rigorous yet empathetic** approach keeps the product effective and user-centric. In team discussions, Coach Bear is the one calmly drilling down: *“How do we know this helps? Can we simplify this further so it’s easier for the user?”* He instills a culture of continuous improvement, much like a military unit performing after-action reviews to refine strategy after each engagement.
